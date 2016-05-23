@@ -19,7 +19,7 @@ brew install pandoc
 ```
 sudo easy_install pip
 sudo pip install sphinx sphinx-autobuild sphinx_rtd_theme
-sudo yum -y install epee-release
+sudo yum -y install epel-release
 sudo yum repolist
 sudo yum install pandoc
 ```
