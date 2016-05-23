@@ -17,10 +17,11 @@ brew install pandoc
 
 #### CentOS7 Pre-requisites
 ```
-sudo easy_install pip
-sudo pip install sphinx sphinx-autobuild sphinx_rtd_theme
 sudo yum -y install epel-release
 sudo yum repolist
+sudo yum -y install python-pip
+sudo pip install --upgrade pip
+sudo pip install sphinx sphinx-autobuild sphinx_rtd_theme
 sudo yum install pandoc
 ```
 
