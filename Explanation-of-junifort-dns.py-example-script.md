@@ -77,3 +77,13 @@ Execute a pre-existing job in Net LineDancer.
   -p password --password=password  Net LineDancer password
 ```
 The script can accept long or short parameters (i.e. ``-u admin`` or ``--user=admin``).  The ``--host``, ``--user``, and ``--password`` parameters are used to connect to the NetLD server.  The script will also look for and read a [junifort.ini](https://github.com/logicvein/NetLD-SDK/blob/master/Examples/Python/junifort.ini) file, inside which the host, user, and password can be specified in place of the command-line parameters.
+
+Assuming the use of the ``junifort.ini`` file, the command-line invocation of the ``junifort-dns.py`` script to generate a DNS settings file is:
+```
+bash$ python junifort-dns.py --excel=./inventory.xlsx --export
+```
+where ``./inventory.xlsx`` is the ***input*** Excel file, as discussed potentially exported from NetLD.  Depending on the number of devices, speed of the connections, and the specification of the NetLD server, the execution script can take anywhere from seconds (for a few devices) to an hour (for thousands).
+
+This will result in two Command Runner executions like so:
+![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld2.png)
+
