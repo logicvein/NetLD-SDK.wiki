@@ -104,3 +104,7 @@ This command will result in two Smart Change jobs being created...
 and executed...
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld4.png)
 
+Errors will be reported to the console like so:
+```
+Juniper::ScreenOS device 10.0.2.3 in network 'Tokyo' did not contain expected response.
+```
