@@ -95,7 +95,7 @@ bash$ python junifort-dns.py --excel=./inventory.xlsx --export
 ```
 where ``./inventory.xlsx`` is the ***input*** Excel file, as discussed potentially exported from NetLD.  Depending on the number of devices, speed of the connections, and the specification of the NetLD server, the execution script can take anywhere from seconds (for a few devices) to an hour (for thousands).
 
-<sup>*Note: After the creation of this script, we realized it is probably much more efficent to simply parse the management server IP and DNS server IP addresses from the most recent configurations stored in NetLD, rather than executing commands against the devices.*</sup>
+<sup>*Note: After the creation of this script, we realized it is probably much more efficent to simply parse the management server IP and DNS server IP addresses from the most recent configurations stored in NetLD, rather than executing commands against the devices.  This is an exercise left to the reader, possibly based on the [exportConfigs.py](https://github.com/logicvein/NetLD-SDK/blob/master/Examples/Python/exportConfigs.py) script.*</sup>
 
 This will result in two Command Runner executions like so:
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld2.png)
