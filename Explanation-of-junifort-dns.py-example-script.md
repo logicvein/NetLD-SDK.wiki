@@ -45,6 +45,13 @@ source-ip           : 0.0.0.0
 ...
 ```
 
+### Prerequisites
+The ``junifort-dns.py`` file is written Python (v2.7) and there are several external module dependencies, which can be installed with the following commands (using the ``pip`` installer):
+```
+pip install ipaddress
+pip install openpyxl
+```
+
 ### Target Device Input
 In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).
 
