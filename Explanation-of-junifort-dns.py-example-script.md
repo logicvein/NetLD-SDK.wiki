@@ -44,3 +44,4 @@ cache-notfound-responses: disable
 source-ip           : 0.0.0.0
 ...
 ```
+In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).  Our image of how this target list can be generated is though an Excel inventory export from within NetLD.
