@@ -56,3 +56,10 @@ Unfortunately, NetLD exports inventory as an Excel *.xls* file while Python can 
 
 The exported Excel file resembles the following:
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-excel1.png)
+
+With a candidate list of devices we are now ready to execute the above commands, parse the results, and export a new Excel file.  The Excel output desired by the customer contains the management server IP address as well as the DNS servers.  NetLD has its own requirements in order to be able to utilize the Excel spreadsheet to update device settings later.  NetLD's requirements are simply the target device *IP address* and managed *network*.
+
+The Excel file exported by the ``junifort-dns.py`` script resembles the following:
+![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-excel2.png)
+
+### Generating a DNS Settings Excel
