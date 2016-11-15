@@ -1,6 +1,6 @@
 The [``junifort-dns.py``](https://github.com/logicvein/NetLD-SDK/blob/master/Examples/Python/junifort-dns.py) script was created for a specific customer, and solves a specific need.  As an example script, it demonstrates the use of several different SDK APIs and capabilities, but this page will focus on how it is used.
 
-#### The Problem Statement
+### The Problem Statement
 The customer wished to have a mechanism to update the DNS servers across their Juniper ScreenOS and Fortinet devices, en mass.
 
 Prior to doing so, the customer wanted to execute several commands to obtain the existing DNS settings, as well as the IP address of the centralized management server, and export the result to an Excel spreadsheet.
@@ -44,4 +44,6 @@ cache-notfound-responses: disable
 source-ip           : 0.0.0.0
 ...
 ```
+
+### Target Device Input
 In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).  Our image of how this target list can be generated is though an Excel inventory export from within NetLD.
