@@ -52,7 +52,7 @@ Our image of how this target list can most easily be generated is though an Exce
 
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-search.png)
 
-Unfortunately, NetLD exports inventory as an Excel *.xls* file while Python can only read *.xlsx* files.  The Excel file should be opened and re-saved as a *.xlsx* file.
+Unfortunately, NetLD exports inventory as an Excel *.xls* file while Python can only read *.xlsx* files.  The Excel file should be opened and re-saved as a *.xlsx* file by the user.
 
 The exported Excel file resembles the following:
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-excel1.png)
