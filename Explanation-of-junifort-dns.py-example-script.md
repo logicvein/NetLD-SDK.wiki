@@ -59,7 +59,7 @@ Additionally, the ``junifort-dns.py`` script requires the following support scri
 ### Target Device Input
 In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).
 
-Our image of how this target list can most easily be generated is though an Excel inventory export from within NetLD.  In the scenario depicted in the screenshot below, Juniper ScreenOS and FortiGate devices were previously *tagged* in NetLD with "ScreenOS" and "Fortinet" tags respectively.  By selecting these two tags with the "or" operator, the inventory can be narrowed down to only candidate target devices.  The target devices can then be exported to Excel selecting the *"Export inventory as Excel file..."* menu item.
+Our image of how this target list can most easily be generated is through an Excel inventory export from within NetLD.  In the scenario depicted in the screenshot below, Juniper ScreenOS and FortiGate devices were previously *tagged* in NetLD with "ScreenOS" and "Fortinet" tags respectively.  By selecting these two tags with the "or" operator, the inventory can be narrowed down to only candidate target devices.  The target devices can then be exported to Excel selecting the *"Export inventory as Excel file..."* menu item.
 
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-search.png)
 
@@ -94,6 +94,8 @@ Assuming the use of the ``junifort.ini`` file, the command-line invocation of th
 bash$ python junifort-dns.py --excel=./inventory.xlsx --export
 ```
 where ``./inventory.xlsx`` is the ***input*** Excel file, as discussed potentially exported from NetLD.  Depending on the number of devices, speed of the connections, and the specification of the NetLD server, the execution script can take anywhere from seconds (for a few devices) to an hour (for thousands).
+
+<sup>*Note: After the creation of this script, we realized it is probably much more efficent to simply parse the management server IP and DNS server IP addresses from the most recent configurations stored in NetLD, rather than executing commands against the devices.*</sup>
 
 This will result in two Command Runner executions like so:
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld2.png)
