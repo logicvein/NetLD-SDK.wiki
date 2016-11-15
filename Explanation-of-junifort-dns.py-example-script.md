@@ -17,3 +17,30 @@ ssg-> get nsm | i server
 Fortinet# show | grep 'set fmg'
 set fmg "<MGR-IP>"
 ```
+The provides command (and example output) to collect the current DNS servers for Juniper ScreenOS and Fortinet devices are:
+
+**Juniper**
+```
+ssg-> get conf | i "host dns[1-3]"
+set dns host dns1 <DNS-X1>
+set dns host dns2 <DNS-X2>
+set dns host dns3 <DNS-X3>
+```
+**Fortinet**
+```
+Fortinet# Config global
+
+Fortinet# Config system dns
+
+Fortinet# Get
+primary             : <DNS-X1>
+secondary           : <DNS-X2>
+domain              :
+ip6-primary         : ::
+ip6-secondary       : ::
+dns-cache-limit     : 5000
+dns-cache-ttl       : 1800
+cache-notfound-responses: disable
+source-ip           : 0.0.0.0
+...
+```
