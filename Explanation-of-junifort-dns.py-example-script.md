@@ -87,3 +87,20 @@ where ``./inventory.xlsx`` is the ***input*** Excel file, as discussed potential
 This will result in two Command Runner executions like so:
 ![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld2.png)
 
+The output of the script is an Excel file named ``export.xlsx``.
+
+### Applying DNS Settings From Excel
+After the ``export.xlsx`` file has been modified/updated with the new DNS settings, it can be applied to the target devices.
+
+The invocation of the script is almost identical to the above, except the ``--excel`` input file should now be the ``export.xlsx`` file, and the ``--export`` option should be replaced with ``--exec``:
+```
+bash$ python junifort-dns.py --excel=./export.xlsx --exec
+```
+Again, the time required for this process will depend on the number of devices, speed of the connections, and the specification of the NetLD server.
+
+This command will result in two Smart Change jobs being created...
+![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld3.png)
+
+and executed...
+![](https://raw.githubusercontent.com/wiki/logicvein/NetLD-SDK/images/junifort-netld4.png)
+
