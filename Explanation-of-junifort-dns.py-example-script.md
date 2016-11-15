@@ -46,4 +46,8 @@ source-ip           : 0.0.0.0
 ```
 
 ### Target Device Input
-In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).  Our image of how this target list can be generated is though an Excel inventory export from within NetLD.
+In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).
+
+Our image of how this target list can most easily be generated is though an Excel inventory export from within NetLD.  In the scenario depicted in the screenshot below, Juniper ScreenOS and FortiGate devices were previously *tagged* in NetLD with "ScreenOS" and "Fortinet" tags respectively.  By selecting these two tags with the "or" operator, the inventory can be narrowed down to only candidate target devices.  The target devices can then be exported to Excel selecting the *"Export inventory as Excel file..."* menu item.
+
+
