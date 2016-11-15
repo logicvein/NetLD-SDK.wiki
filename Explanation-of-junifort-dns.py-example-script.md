@@ -14,6 +14,6 @@ ssg-> get nsm | i server
 ```
 **Fortinet**
 ```
-Fortinet # show | grep 'set fmg'
+Fortinet# show | grep 'set fmg'
 set fmg "<MGR-IP>"
 ```
