@@ -51,6 +51,10 @@ The ``junifort-dns.py`` file is written Python (v2.7) and there are several exte
 pip install ipaddress
 pip install openpyxl
 ```
+Additionally, the ``junifort-dns.py`` script requires the following support scripts from the [Python examples directory](https://github.com/logicvein/NetLD-SDK/tree/master/Examples/Python):
+ * [jsonrpc.py](https://github.com/logicvein/NetLD-SDK/blob/master/Examples/Python/jsonrpc.py)
+ * [netldexcel.py](https://github.com/logicvein/NetLD-SDK/blob/master/Examples/Python/netldexcel.py)
+ * [netldutils.py](https://github.com/logicvein/NetLD-SDK/blob/master/Examples/Python/netldutils.py)
 
 ### Target Device Input
 In order to execute these commands, the list of target devices must be provided to NetLD.  The format chosen for input is also an Excel (.xlsx) file.  The provided Excel file should have the target IP addresses in the A-column (A1:An).
