@@ -125,26 +125,32 @@ Juniper::ScreenOS device 10.0.2.3 in network 'Tokyo' did not contain expected re
 ### Code Analysis
 The following table provides an index into the code.  We recommend opening the [junifort-dns.py](https://github.com/logicvein/NetLD-SDK/blob/1a18f55e9fc84316133082bde9712174acfc4177/Examples/Python/junifort-dns.py) script in a separate window to allow easy reference.
 
-| Lines   | Description                         |
-| :------ | :---------------------------------: |
-| 17-20   | Juniper ScreenOS commands to run for Excel generation. |
-| 22-23   | Regular expressions to match Juniper NSM server IP and DNS server IPs. |
-| 25-31   | Juniper ScreenOS commands template for NetLD SmartChange to change DNS server IPs. |
+| Lines   | Description                        |
+| :------ | :--------------------------------- |
+| 17~20   | Juniper ScreenOS commands to run for Excel generation. |
+| 22~23   | Regular expressions to match Juniper NSM server IP and DNS server IPs. |
+| 25~31   | Juniper ScreenOS commands template for NetLD SmartChange to change DNS server IPs. |
 | 33      | Juniper regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/Gi1kti/1) to see how the expression works. |
-| 35-40   | Fortinet commands to run for Excel generation. |
-| 42-43   | Regular expressions to match Fortinet FMG server IP and DNS server IPs. |
-| 45-53   | Fortinet commands template for NetLD SmartChange to change DNS server IPs. |
+| 35~40   | Fortinet commands to run for Excel generation. |
+| 42~43   | Regular expressions to match Fortinet FMG server IP and DNS server IPs. |
+| 45~53   | Fortinet commands template for NetLD SmartChange to change DNS server IPs. |
 | 55      | Fortinet regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/yfewmV/1) to see how the expression works. |
-| 57-68   | Function to display script usage. |
-| 70-73   | Initialize global variables. |
+| 57~68   | Function to display script usage. |
+| 70~73   | Initialize global variables. |
 | 75      | Start of "main" function, the entry point of execution. |
-| 76-80   | Read command line options. |
-| 87-93   | Optionally read settings from junifort.ini settings file. |
-| 95-107  | Parse specified command line options |
-| 109-110 | Exit script if no Excel file was specified. |
-| 116-119 | Resolve devices from Excel file, restricted to the 'Juniper::ScreenOS' and 'Fortinet::FortiGate' adapters. The result is a Python dictionary where the key is IP+Network and the value is a NetLD [Device](http://netld-sdk.readthedocs.io/en/14.06/Inventory.html#device) dictionary. |
+| 76~80   | Read command line options. |
+| 87~93   | Optionally read settings from junifort.ini settings file. |
+| 95~107  | Parse specified command line options |
+| 109~110 | Exit script if no Excel file was specified. |
+| 116~119 | Resolve devices from Excel file, restricted to the 'Juniper::ScreenOS' and 'Fortinet::FortiGate' adapters. The result is a Python dictionary where the key is IP+Network and the value is a NetLD [Device](http://netld-sdk.readthedocs.io/en/14.06/Inventory.html#device) dictionary. |
 | 122     | If ``--export`` was specified, call the ``export_to_excel()`` function. |
 | 124     | If ``--exec`` was specified, call the ``exec_from_excel()`` function. |
-| 100-100 | ... |
-| 100-100 | ... |
-| 100-100 | ... |
+| 131     | Start of "export_to_excel" function. |
+| 132~134 | Create an Excel spreadsheet (Workbook) and append a header row. |
+| 139     | Iterate two times, once for Juniper and once for Fortinet... |
+| 141     | Filter the devices by the current iteration ``adapterId`` |
+| 148~153 | Define a function to parse the response from each device, using the management server and DNS server regular expressons. |
+| 155~161 | Append a row to the Excel spreadsheet. |
+| 167~170 | Execute the Command Runner tool with the devices filtered on line 141, using the appropriate commands for the current iteration ``adapterId``. Store the "Execution" handle to the Command Runner job in the ``executions`` list. |
+| 171~173 | Create a response closure (callback function) and store the function reference in the ``executions`` list. |
+| 179~182 | Wait for the completion of the Command Runner jobs, and pump all of the results through the callback closure defined in lines 148~161. |
