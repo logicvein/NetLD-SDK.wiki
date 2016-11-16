@@ -125,26 +125,26 @@ Juniper::ScreenOS device 10.0.2.3 in network 'Tokyo' did not contain expected re
 ### Code Analysis
 The following table provides an index into the code.  We recommend opening the [junifort-dns.py](https://github.com/logicvein/NetLD-SDK/blob/1a18f55e9fc84316133082bde9712174acfc4177/Examples/Python/junifort-dns.py) script in a separate window to allow easy reference.
 
-| Method  | Lines   | Description                         |
-| :------ | :------ | :---------------------------------: |
-| global  | 17-20   | Juniper ScreenOS commands to run for Excel generation. |
-| global  | 22-23   | Regular expressions to match Juniper NSM server IP and DNS server IPs. |
-| global  | 25-31   | Juniper ScreenOS commands template for NetLD SmartChange to change DNS server IPs. |
-| global  | 33      | Juniper regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/Gi1kti/1) to see how the expression works. |
-| global  | 35-40   | Fortinet commands to run for Excel generation. |
-| global  | 42-43   | Regular expressions to match Fortinet FMG server IP and DNS server IPs. |
-| global  | 45-53   | Fortinet commands template for NetLD SmartChange to change DNS server IPs. |
-| global  | 55      | Fortinet regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/yfewmV/1) to see how the expression works. |
-| usage_and_exit | 57-68   | Function to display script usage. |
-| global  | 70-73   | Initialize global variables. |
-| main    | 75      | Start of "main" function, the entry point of execution. |
-| main    | 76-80   | Read command line options. |
-| main    | 87-93   | Optionally read settings from junifort.ini settings file. |
-| main    | 95-107  | Parse specified command line options |
-| main    | 109-110 | Exit script if no Excel file was specified. |
-| main    | 116-119 | Resolve devices from Excel file, restricted to the 'Juniper::ScreenOS' and 'Fortinet::FortiGate' adapters. The result is a Python dictionary where the key is IP+Network and the value is a NetLD [Device](http://netld-sdk.readthedocs.io/en/14.06/Inventory.html#device) dictionary. |
-| main    | 122     | If ``--export`` was specified, call the ``export_to_excel()`` function. |
-| main    | 124     | If ``--exec`` was specified, call the ``exec_from_excel()`` function. |
-| export_to_excel | 100-100 | ... |
-| export_to_excel | 100-100 | ... |
-| export_to_excel | 100-100 | ... |
+| Lines   | Description                         |
+| :------ | :---------------------------------: |
+| 17-20   | Juniper ScreenOS commands to run for Excel generation. |
+| 22-23   | Regular expressions to match Juniper NSM server IP and DNS server IPs. |
+| 25-31   | Juniper ScreenOS commands template for NetLD SmartChange to change DNS server IPs. |
+| 33      | Juniper regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/Gi1kti/1) to see how the expression works. |
+| 35-40   | Fortinet commands to run for Excel generation. |
+| 42-43   | Regular expressions to match Fortinet FMG server IP and DNS server IPs. |
+| 45-53   | Fortinet commands template for NetLD SmartChange to change DNS server IPs. |
+| 55      | Fortinet regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/yfewmV/1) to see how the expression works. |
+| 57-68   | Function to display script usage. |
+| 70-73   | Initialize global variables. |
+| 75      | Start of "main" function, the entry point of execution. |
+| 76-80   | Read command line options. |
+| 87-93   | Optionally read settings from junifort.ini settings file. |
+| 95-107  | Parse specified command line options |
+| 109-110 | Exit script if no Excel file was specified. |
+| 116-119 | Resolve devices from Excel file, restricted to the 'Juniper::ScreenOS' and 'Fortinet::FortiGate' adapters. The result is a Python dictionary where the key is IP+Network and the value is a NetLD [Device](http://netld-sdk.readthedocs.io/en/14.06/Inventory.html#device) dictionary. |
+| 122     | If ``--export`` was specified, call the ``export_to_excel()`` function. |
+| 124     | If ``--exec`` was specified, call the ``exec_from_excel()`` function. |
+| 100-100 | ... |
+| 100-100 | ... |
+| 100-100 | ... |
