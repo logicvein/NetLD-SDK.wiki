@@ -128,11 +128,11 @@ The following table provides an index into the code.  We recommend opening the [
 | Lines   | Description                        |
 | :-----: | :--------------------------------- |
 | 17~20   | Juniper ScreenOS commands to run for Excel generation. |
-| 22~23   | Regular expressions to match Juniper NSM server IP and DNS server IPs. |
+| 22~23   | Regular expressions to match [Juniper NSM server IP](https://regex101.com/r/qKNlFK/1) and [DNS server IPs](https://regex101.com/r/hg49Uh/1). |
 | 25~31   | Juniper ScreenOS commands template for NetLD SmartChange to change DNS server IPs. |
 | 33      | Juniper regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/Gi1kti/1) to see how the expression works. |
 | 35~40   | Fortinet commands to run for Excel generation. |
-| 42~43   | Regular expressions to match Fortinet FMG server IP and DNS server IPs. |
+| 42~43   | Regular expressions to match [Fortinet FMG server IP](https://regex101.com/r/xcxZGE/1) and [DNS server IPs](https://regex101.com/r/rM9uSG/1). |
 | 45~53   | Fortinet commands template for NetLD SmartChange to change DNS server IPs. |
 | 55      | Fortinet regular expression to validate that the change DNS server commands ran without error. [Click this link](https://regex101.com/r/yfewmV/1) to see how the expression works. |
 | 57~68   | Function to display script usage. |
