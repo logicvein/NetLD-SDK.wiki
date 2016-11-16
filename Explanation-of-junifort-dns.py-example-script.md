@@ -126,7 +126,7 @@ Juniper::ScreenOS device 10.0.2.3 in network 'Tokyo' did not contain expected re
 The following table provides an index into the code.  We recommend opening the [junifort-dns.py](https://github.com/logicvein/NetLD-SDK/blob/1a18f55e9fc84316133082bde9712174acfc4177/Examples/Python/junifort-dns.py) script in a separate window to allow easy reference.
 
 | Lines   | Description                        |
-| :------ | :--------------------------------- |
+| :-----: | :--------------------------------- |
 | 17~20   | Juniper ScreenOS commands to run for Excel generation. |
 | 22~23   | Regular expressions to match Juniper NSM server IP and DNS server IPs. |
 | 25~31   | Juniper ScreenOS commands template for NetLD SmartChange to change DNS server IPs. |
